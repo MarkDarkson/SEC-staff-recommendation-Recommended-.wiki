@@ -1,0 +1,12 @@
+[SIZE=4][COLOR="#FFFFFF"][FONT=Century Gothic][table="width: 700, align: center, class: outer_border"]
+[TR="bgcolor: #000000"]
+	[td][CENTER][img]https://image.ibb.co/gsa7Ey/SEC1.png[/img][/CENTER]
+[hr][/hr]
+I am "Name" from "Department name" would like to [COLOR="#00FF00"]Recommend [/COLOR] the applicant for the following reasons:
+[COLOR="#00FF00"]
+1) #Reason1 
+2) #Reason2
+3) #Reason3
+[/COLOR]
+[/td]
+[/tr][/table][/FONT][/COLOR][/SIZE]
